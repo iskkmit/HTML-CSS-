@@ -1,13 +1,82 @@
-<!doctype html>
-<html lang=""ja">
-    <head>
-        <meta charset=""UTF-8">
-        <title>猫の実態</title>
-        <meta name=""description" content=""根kの好きなもの、日々の生活をご紹介">
-    </head>
 
-    <body>
-        <h1>猫の1日</h1>
-        <p>ひたすら寝ています。</p>
-    </body>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>chocoZAP LP</title>
+</head>
+<body>
+
+    <section>
+    <h5>🤏chocoZAP</h5>
+    <h4>ゆるっとちょこっと ”頑張りすぎない”</h4>
+    <h1>私の新しい運動習慣</h1>
+    <p>1日たった5分から始められる、コンビニ感覚のジムです。着替えや靴の履き替え不要で、普段着のまま気軽に立ち寄れます。</p>
+    <h4>ずーっと月額</h4>
+    <h2>2,980円 <span>（税込3,278円）</span></h2>
+    <table>
+    <tr>
+        <td>✅ 入会金・事務手数料なし！</td>
+        <td>✅ 追加料金なし！</td>
+        <td>✅ 継続の縛りなし！</td>
+    </tr>
+    </table>
+    <input type="button" value="スマホで簡単！ご入会はこちら">
+    <input type="button" value="📍 店舗一覧はこちら">
+    </section>
+
+    <section>
+    <h2>選ばれる3つの理由</h2>
+    <h3>1. 着替え・靴の履き替え不要</h3>
+    <p>思い立った時にそのまま入館可能。通勤・通学や買い物の合間に無理なく続けられます。</p>
+    <h3>2. 24時間365日・全店舗通い放題</h3>
+    <p>好きな時間に利用でき、自宅や職場の近くなど全国の店舗を自由に使い分けられます。</p>
+    <h3>3. スマホ1つで完結</h3>
+    <p>アプリのQRコードで入館でき、マシンの使い方も動画で分かりやすく確認できます。</p>
+    </section>
+
+    <section>
+    <h2>月額料金で使えるサービス</h2>
+    <p>運動マシンだけでなく、美容・リフレッシュ設備も追加料金なしで利用できます（一部店舗を除く）。</p>
+    <table>
+    <tr>
+        <th>サービス</th>
+        <th>特徴</th>
+    </tr>
+    <tr>
+        <td>トレーニングマシン</td>
+        <td>初心者でも使いやすいマシンを完備。スキマ時間で効率よく運動できます。</td>
+    </tr>
+    <tr>
+        <td>セルフエステ・脱毛</td>
+        <td>個室で自分のペースでケア可能。美容目的でも通いやすい環境です。</td>
+    </tr>
+    <tr>
+        <td>その他設備</td>
+        <td>セルフネイル・ホワイトニング・マッサージチェアなども利用できます。</td>
+    </tr>
+    </table>
+    </section>
+
+    <section>
+    <h2>始め方（最短5分）</h2>
+    <table>
+    <tr>
+        <th>STEP 1</th>
+        <td>Webから会員登録をしてプランを選択します。</td>
+    </tr>
+    <tr>
+        <th>STEP 2</th>
+        <td>専用アプリにログインし、入館用QRコードを表示します。</td>
+    </tr>
+    <tr>
+        <th>STEP 3</th>
+        <td>お近くの店舗へ行ってすぐスタートできます。</td>
+    </tr>
+    </table>
+    <input type="button" value="スマホで簡単！!ご入会はこちら">
+    <input type="button" value="📍 店舗一覧はこちら">
+    </section>
+
+</body>
 </html>
